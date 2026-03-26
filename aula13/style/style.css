@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    display: flex;
+    position: relative;
+    justify-content: flex-end;
+    align-items: end;
+    & .zap{
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+
+        & i{
+            font-size: 80px;
+            color: green;
+            display: flex;
+            justify-content: center;
+            align-items: center;       
+        margin-top: 6px;
+        }
+
+    }
+}
